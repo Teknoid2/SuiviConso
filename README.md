@@ -1,6 +1,6 @@
 # Suivi Conso
 
-Un **dashboard web local et autonome** pour suivre sa consommation personnelle, visualiser ses habitudes et garder le contrôle sur ses données — sans aucune dépendance externe.
+Un **dashboard web local et autonome** pour suivre sa consommation personnelle de drogue, visualiser ses habitudes et garder le contrôle sur ses données — sans aucune dépendance externe.
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQLite](https://img.shields.io/badge/Base-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
@@ -13,7 +13,7 @@ Un **dashboard web local et autonome** pour suivre sa consommation personnelle, 
 
 **Suivi Conso** tourne entièrement sur ta machine : une interface web légère servie en local, un unique fichier **SQLite** pour tout stocker, et zéro bibliothèque tierce à installer.
 
-Il peut être lancé directement depuis Python ou installé comme une application de bureau sous Debian / Ubuntu grâce au paquet `.deb`.
+Il peut être installé comme une application de bureau sous Debian / Ubuntu grâce au paquet `.deb` ou lancer directement via l'AppImage.
 
 ---
 
