@@ -77,9 +77,3 @@ Il peut être installé comme une application de bureau sous Debian / Ubuntu gr�
 * **Accès local uniquement** — le serveur écoute exclusivement sur `127.0.0.1`.
 * **Protection de l'API** — validation des en-têtes `Host`, `Origin` et `Sec-Fetch-Site` contre les requêtes cross-origin / DNS rebinding.
 * **Portabilité totale** — toutes les données tiennent dans un seul fichier `.db` facile à sauvegarder ou déplacer.
-
----
-
-## Licence
-
-MIT (ou à adapter selon ton choix).
