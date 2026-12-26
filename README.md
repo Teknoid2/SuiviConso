@@ -9,6 +9,9 @@ Un **dashboard web local et autonome** pour suivre sa consommation personnelle d
 
 ---
 
+(https://i.ibb.co/zHQNNncY/image-de-Bkz1.webp) 
+
+
 ## En bref
 
 **Suivi Conso** tourne entièrement sur ta machine : une interface web légère servie en local, un unique fichier **SQLite** pour tout stocker, et zéro bibliothèque tierce à installer.
