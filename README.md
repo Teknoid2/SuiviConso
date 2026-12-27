@@ -9,7 +9,7 @@ Un **dashboard web local et autonome** pour suivre sa consommation personnelle d
 
 ---
 
-![Image](https://i.ibb.co/zHQNNncY/image-de-Bkz1.webp) 
+![Image](https://i.ibb.co/Z62NfwcF/Fire-Shot-Capture-017-Suivi-Conso-127-0-0-1.png) 
 
 
 ## En bref
